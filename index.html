@@ -6,18 +6,18 @@
     <title>Calculadora de Reversa de Pallets | Carga Cheia</title>
     <style>
       :root {
-        --green-900: #2a164f;
-        --green-700: #563091;
-        --green-500: #7a4cc2;
-        --lime-300: #c9f05f;
+        --green-900: #131e23;
+        --green-700: #3038b8;
+        --green-500: #505fff;
+        --lime-300: #505fff;
         --amber-500: #f5a524;
-        --ink: #211934;
-        --muted: #625a71;
-        --line: #e3dff0;
-        --soft: #f7f4fb;
+        --ink: #131e23;
+        --muted: #52606a;
+        --line: #dde2ff;
+        --soft: #f6f7ff;
         --white: #ffffff;
         --danger: #b54708;
-        --shadow: 0 22px 70px rgba(42, 22, 79, 0.16);
+        --shadow: 0 22px 70px rgba(80, 95, 255, 0.18);
       }
 
       * {
@@ -61,15 +61,10 @@
         letter-spacing: 0;
       }
 
-      .brand-mark {
-        width: 42px;
-        height: 42px;
-        border-radius: 6px;
-        display: grid;
-        place-items: center;
-        color: var(--green-900);
-        background: linear-gradient(135deg, var(--lime-300), #e6f8b7);
-        font-weight: 900;
+      .brand-logo {
+        width: min(260px, 58vw);
+        height: auto;
+        display: block;
       }
 
       .nav a {
@@ -81,8 +76,8 @@
 
       .hero {
         background:
-          linear-gradient(90deg, rgba(42, 22, 79, 0.95), rgba(86, 48, 145, 0.84)),
-          radial-gradient(circle at 80% 30%, rgba(201, 240, 95, 0.32), transparent 32%),
+          linear-gradient(90deg, rgba(19, 30, 35, 0.96), rgba(80, 95, 255, 0.82)),
+          radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.22), transparent 32%),
           var(--green-900);
         color: var(--white);
       }
@@ -98,7 +93,7 @@
 
       .eyebrow {
         margin: 0 0 14px;
-        color: var(--lime-300);
+        color: #e3e6ff;
         font-size: 13px;
         font-weight: 800;
         text-transform: uppercase;
@@ -170,8 +165,8 @@
         border-radius: 50%;
         display: grid;
         place-items: center;
-        color: var(--green-900);
-        background: var(--lime-300);
+        color: var(--green-500);
+        background: var(--white);
         font-weight: 900;
       }
 
@@ -284,7 +279,7 @@
         margin-top: 20px;
         border: 0;
         border-radius: 6px;
-        color: var(--green-900);
+        color: var(--white);
         background: var(--lime-300);
         cursor: pointer;
         font-size: 16px;
@@ -292,7 +287,7 @@
       }
 
       .submit:hover {
-        background: #cff277;
+        background: #3f4be6;
       }
 
       .result-panel {
@@ -347,7 +342,7 @@
         padding: 20px;
         border-radius: 8px;
         color: var(--green-900);
-        background: #eef8df;
+        background: #eef1ff;
       }
 
       .highlight strong {
@@ -405,7 +400,7 @@
         justify-content: center;
         border-radius: 6px;
         padding: 0 22px;
-        color: var(--green-900);
+        color: var(--white);
         background: var(--lime-300);
         font-weight: 900;
         text-decoration: none;
@@ -459,8 +454,11 @@
     <header class="topbar">
       <nav class="nav" aria-label="Navegação principal">
         <div class="brand">
-          <div class="brand-mark">CC</div>
-          <div>Carga Cheia</div>
+          <img
+            class="brand-logo"
+            src="assets/carga-cheia-logo.png"
+            alt="Carga Cheia"
+          />
         </div>
         <a href="#calculadora">Calcular prejuízo</a>
       </nav>
